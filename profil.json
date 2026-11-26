@@ -1,0 +1,15 @@
+{
+  "jmeno": "Matyáš Novák",
+  "vek": 17,
+  "je_plnolety": false,
+  "poznamka": null,
+  "adresa": {
+    "mesto": "Praha",
+    "psc": "110 00"
+  },
+  "konicky": [
+    "programování",
+    "hraní her",
+    "cyklistika"
+  ]
+}
